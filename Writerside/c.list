@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE categories
+        SYSTEM "https://resources.jetbrains.com/writerside/1.0/categories.dtd">
+<categories>
+    <category id="overview" name="Overview" order="1"/>
+    <category id="getting-started" name="Getting Started" order="2"/>
+    <category id="architecture" name="Architecture" order="3"/>
+    <category id="ui" name="UI Components" order="4"/>
+    <category id="pages" name="Pages" order="5"/>
+    <category id="features" name="Features" order="6"/>
+    <category id="development" name="Development Guide" order="7"/>
+    <category id="deployment" name="Deployment" order="8"/>
+</categories>

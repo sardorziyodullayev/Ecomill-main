@@ -1,0 +1,73 @@
+.recipeCardWrapper {
+    border-radius: 0;
+    padding-left: 0;
+    padding-right: 0;
+    background-color: transparent;
+    //max-width: 1100px;
+
+    .recipeCardWrapperGroup {
+        align-items: flex-start;
+        flex-direction: column;
+        flex-wrap: nowrap;
+
+        .recipeListItem {
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 22px;
+            text-transform: uppercase;
+        }
+
+        .recipeCardImageBox {
+            width: 100%;
+
+            .recipeCardImage {
+                width: 100% !important;
+                height: auto;
+                object-fit: cover;
+            }
+
+            @media (min-width: 62em) {
+                .recipeCardImage {
+                    width: 400px;
+                    height: 400px;
+                }
+            }
+        }
+
+        .recipeCardTitle {
+            text-align: left;
+            font-weight: 700;
+            font-size: 32px;
+            color: #38120C;
+            margin-bottom: var(--mantine-spacing-xs);
+            line-height: 1;
+        }
+
+        .recipeCardSpoiler {
+            margin-top: 30px;
+            font-weight: 500;
+            font-size: 14px;
+            color: #38120CB2;
+            text-transform: uppercase;
+
+            .recipeCardShowMore {
+                text-transform: uppercase;
+                font-weight: 400;
+                font-size: 24px;
+                color: #38120C;
+            }
+        }
+
+        @media (min-width: 62em) {
+            .recipeCardImageBox {
+                width: 400px;
+            }
+        }
+    }
+
+    @media (min-width: 62em) {
+        .recipeCardWrapperGroup {
+            flex-direction: row;
+        }
+    }
+}

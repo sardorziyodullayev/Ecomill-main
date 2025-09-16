@@ -1,0 +1,106 @@
+.productDetailHeader {
+    background-color: #165601;
+    padding: 50px;
+
+    .productDetailHeaderTitle {
+        color: #ffffff;
+        font-weight: 400;
+        font-size: 48px;
+        line-height: 80px;
+        text-transform: capitalize;
+    }
+
+    .productDetailHeaderText {
+        color: #ffffff;
+        font-weight: 400;
+        font-size: 22px;
+        line-height: 22px;
+    }
+}
+
+.productDetailWrapper {
+    .productDetailWrapperGrid {
+        align-items: center;
+        justify-content: center;
+
+        .productDetailWrapperGridCard {
+            .productDetailWrapperGridCardI {
+                object-fit: contain;
+            }
+
+            .productDetailWrapperGridCardT {
+                text-align: center;
+                font-weight: 700;
+                margin-top: var(--mantine-spacing-sm);
+            }
+        }
+
+        .productDetailWrapperGridCardDescriptionC {
+            display: flex;
+            align-items: center;
+            color: #165601;
+            padding-top: 30px;
+            padding-bottom: 30px;
+
+            .productDetailAbout {
+                .productCharacter {
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 28px;
+
+                    span {
+                        font-weight: 400;
+                    }
+                }
+            }
+
+            .orderButton {
+                background-color: #124701;
+            }
+
+            .productDetailWrapperGridCardTitle {
+                font-weight: 400;
+                font-size: 36px;
+                line-height: 44px;
+            }
+
+            .productDetailWrapperGridCardText {
+                font-weight: 500;
+                font-size: var(--mantine-font-size-md);
+            }
+
+            .productDetailWrapperGridCardDescription {
+                text-align: left;
+                font-size: 20px;
+                line-height: 28px;
+                white-space: pre-line;
+            }
+        }
+
+    }
+}
+
+.tab {
+    position: relative;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+
+    @mixin hover {
+        background-color: transparent;
+        color: #ffffff;
+    }
+
+    &[data-active] {
+        font-weight: 700;
+        z-index: 1;
+        border-color: var(--mantine-color-blue-filled);
+        color: var(--mantine-color-white);
+
+        @mixin hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+    }
+}
+

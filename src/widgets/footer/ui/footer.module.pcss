@@ -1,0 +1,179 @@
+.footerWrapper {
+    position: relative;
+    padding: 64px 0;
+    background-color: #165601;
+
+    @media (max-width: 512px) {
+        padding: 20px 0
+    }
+
+    .footerDivider {
+        color: #000000;
+    }
+
+    .footerContainer {
+        .footerGrid {
+            .footerGridLogo {
+                .footerLogoImage {
+                    width: 80px;
+                }
+
+                .footerLogoText {
+                    font-weight: 400;
+                    font-size: 14px;
+                    color: #ffffff;
+                    line-height: 20px;
+                }
+            }
+
+            .footerSocialIcons {
+                border-radius: 50%;
+                background-color: rgba(255, 255, 255, 0.1);
+                border: none;
+            }
+
+            .footerGridGroup {
+                align-items: flex-start;
+                justify-content: flex-start;
+
+                .footerGridGroupList {
+                    list-style: none;
+
+                    .footerGridGroupListLink {
+                        text-decoration: none;
+                        font-weight: 400;
+                        font-size: 14px;
+                        line-height: 20px;
+                        color: #ffffff;
+
+                        &:active {
+                            color: black;
+                        }
+                    }
+                }
+            }
+
+            .footerListTitle {
+                text-align: left;
+                font-weight: 700;
+                font-size: 20px;
+                line-height: 28px;
+                color: #ffffff;
+            }
+
+            .footerGridGroupC {
+                justify-content: flex-start;
+                flex-wrap: wrap;
+
+                .footerGridGroupCG {
+                    flex-wrap: nowrap;
+
+                    .footerGridGroupCGStack {
+                        gap: 0;
+
+                        .footerGridGroupCGStackT1 {
+                            line-height: 1.1;
+                            font-weight: 700;
+                            font-size: 13px;
+                            color: #483012;
+                        }
+
+                        .footerGridGroupCGStackT2 {
+                            line-height: 1.1;
+                            font-weight: 400;
+                            font-size: 24px;
+                            color: #483012;
+                            white-space: nowrap;
+                        }
+
+                        .footerGridGroupCGStackT3 {
+                            text-transform: lowercase;
+                            line-height: 1.1;
+                            font-weight: 400;
+                            font-size: 15px;
+                            color: #483012;
+                        }
+                    }
+                }
+            }
+
+            @media (min-width: 62em) {
+                .footerGridGroup {
+                    justify-content: center;
+                }
+            }
+
+            @media (min-width: 48em) {
+                .footerGridGroupC {
+                    justify-content: center;
+                    flex-wrap: nowrap;
+                }
+            }
+        }
+
+        @media (min-width: 62em) {
+            .footerGrid {
+                //margin-top: 100px;
+            }
+        }
+    }
+}
+
+.footerSocial {
+    position: relative;
+    //padding-top: var(--mantine-spacing-xl);
+    padding-left: var(--mantine-spacing-xl);
+    padding-right: var(--mantine-spacing-xl);
+
+    .footerSocialContainer {
+        padding: 0;
+
+        .footerSocialContainerF {
+            justify-content: center;
+            //margin-bottom: var(--mantine-spacing-xl);
+
+            .footerSocialContainerFG {
+                gap: var(--mantine-spacing-xl);
+            }
+        }
+    }
+}
+
+.footerSocial::before {
+    width: calc(var(--mantine-spacing-md) * 2 + 100%);
+    height: calc(var(--mantine-spacing-xl) + 100%);
+    position: absolute;
+    content: "";
+    top: 0;
+    left: calc(var(--mantine-spacing-md) * -1);
+    background-color: #175700;
+    z-index: -1;
+}
+
+.footerSocialStack {
+    gap: 0;
+    text-align: center;
+
+    .footerSocialStackText {
+        text-transform: capitalize;
+        font-weight: 400;
+        color: #666666;
+        font-size: 16px;
+    }
+
+    .footerSocialStackGroup {
+        gap: var(--mantine-spacing-md);
+        justify-content: center;
+
+        .footerSocialStackGroupT {
+            text-transform: capitalize;
+            font-weight: 400;
+            color: #7a7a7a;
+            font-size: 16px;
+        }
+
+        & > * {
+            line-height: 15px;
+        }
+    }
+}

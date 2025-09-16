@@ -1,0 +1,253 @@
+{
+  "home": "Bosh sahifa",
+  "about": "Biz haqimizda",
+  "catalog": "Katalog",
+  "guarantees": "Sertifikatlash",
+  "partnership": "Hamkorlik",
+  "recipe": "Retsept",
+  "reviews": "Sharhlar",
+  "contact": "Aloqa",
+  "hero-section-title": "ECO MILL - VAQT SINOVIDAN O'TGAN.",
+  "hero-section-description": "BIZ FAQAT TABIIY INGREDIENTLARDAN FOYDALANGAN HOLDA, MAZALI SIFATLI MAKARON ISHLAB CHIQARAMIZ, BIZNING MAHSULOTIMIZ BIZNING QONIQARLI MAMLAKATIMIZ UCHUN IDEALDIR",
+  "product": "MAHSULOT",
+  "home-product-description": "Ishonishingiz mumkin bo'lgan mahsulotlarni olishingizni ta'minlash uchun har kuni ishlaymiz. Eko tegirmon un va makaron mahsulotlari mutaxassislarimizning mahorati va ishlab chiqarishning har bir bosqichida qat'iy nazorat natijasidir.",
+  "show-more": "Batafsil",
+  "contact-text": "Lorem ipsum dolor sit amet, adipiscing elit. In hac habitasse platea dictumst. Duis porta, quam ut finibus ultrices.",
+  "less-more": "Qisqacha",
+  "fast-recipe": "Tezkor retsept",
+  "parallax-button": "Aylantirish uchun bosing",
+  "about-us": "EcoMill haqida",
+  "adress-with-us": "Toshkent, Husayn Boyqaro ko'chasi, 92a",
+  "our-pasta": "Bizning makaronlar",
+  "our-pasta-description": "Biz makaronning keng assortimentini ishlab chiqaramiz: spagetti, penni, fusilly, tortillalar va boshqalar. Har bir makaron turi tanlangan bug'doydan tayyorlanadi va ishlab chiqarishning har bir bosqichida qattiq sifat nazoratidan o'tadi. Bizning makaronimiz o'z shaklini saqlab qoladi, qaynatilmaydi va har qanday idish uchun idealdir. Biz sizga nafaqat ta'mi, balki beqiyos sifati bilan ham ajralib turadigan mahsulotlarni taqdim etish uchun ilg'or texnologiyalarni joriy qildik va jahon tendentsiyalarini kuzatib boramiz. Eko tegirmon o‘z ishining ustalari va zamonaviy jihozlarning uyg‘unlashgan mehnati samarasidir.",
+  "how-we-work": "Qanday qilib makaron qilamiz",
+  "how-we-work-description": "Bizning makaronimiz an'anaviy retseptlardan foydalangan holda zamonaviy uskunalarda ishlab chiqariladi. Biz ishlab chiqarishning barcha bosqichlarida xalqaro sifat va xavfsizlik standartlariga, xom ashyoni tayyor mahsulotlarni qadoqlash uchun qadoqlash uchun qat'iy nazar bilan bajaramiz. Bizning makaronimiz nafaqat mazali, balki iste'molchi uchun xavfsizligini ta'minlash uchun har bir tafsilotga e'tibor beramiz.",
+  "pasta": "Makaron",
+  "penne-description": "Ushbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.\n Ushbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.\nUshbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.",
+  "fusilli-description": "Ushbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.\n Ushbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.\nUshbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.",
+  "tubettirigati-description": "Ushbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.\n Ushbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.\nUshbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.",
+  "spaghettini-description": "Ushbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.\n Ushbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.\nUshbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.",
+  "spaghettini-description-big": "Ushbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.\n Ushbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.\nUshbu turdagi makaronning nomi italyancha \"penna\" - \"tuklar\" so'zidan kelib chiqqan, shuning uchun ular \"tuklar\" deb ataladi. Penne rigate Italiya yarim orolida eng sevimli makaron formatlaridan biri bo'lib, deyarli har bir mintaqaning o'z nomi bor.",
+  "recipes-description": "1. Spagetti qaynatiladi: Katta qozonda tuz solingan suvni qaynatib oling. Spagetti qo'shing va ularni paketdagi ko'rsatmalarga muvofiq, odatda taxminan 8-10 daqiqada Al dente holatiga (ichida biroz qattiq) pishiring. Shundan so'ng, suvni to'kib tashlang, lekin sous uchun bir oz qoldiring. Sosni tayyorlash uchun skovorodkada zaytun moyini qizdiring, maydalangan sarimsoq qo'shing va oltin rangga qadar qovuring. Keyin tug'ralgan pomidor qo'shing va o'rtacha olovda taxminan 5-7 daqiqa qaynatib oling. Sizning ta'mingizga tuz va qalampir. Sosni xamir bilan aralashtirib, maydalangan pishloq va yangi reyhan sepib, issiq xizmat qiling. 2. Spagetti qaynatiladi: katta qozonda, tuz bilan suv qaynatiladi. Spagetti qo'shing va ularni paketdagi ko'rsatmalarga muvofiq, odatda taxminan 8-10 daqiqada Al dente holatiga (ichida biroz qattiq) pishiring. Shundan so'ng, suvni to'kib tashlang, lekin sous uchun bir oz qoldiring. Sosni tayyorlash uchun skovorodkada zaytun moyini qizdiring, tug'ralgan sarimsoq qo'shing va oltin rangga qadar qovuring. Keyin tug'ralgan pomidor qo'shing va o'rtacha olovda taxminan 5-7 daqiqa qaynatib oling. Sizning ta'mingizga tuz va qalampir. Sosni xamir bilan aralashtirib, maydalangan pishloq va yangi reyhan sepib, issiq xizmat qiling. 3. Spagetti qaynatib oling: Katta skovorodkada suvni tuz bilan qaynatib oling. Spagetti qo'shing va ularni paketdagi ko'rsatmalarga muvofiq, odatda taxminan 8-10 daqiqada Al dente holatiga (ichida biroz qattiq) pishiring. Shundan so'ng, suvni to'kib tashlang, lekin sous uchun bir oz qoldiring. Sosni tayyorlash uchun skovorodkada zaytun moyini qizdiring, tug'ralgan sarimsoq qo'shing va oltin rangga qadar qovuring. Keyin tug'ralgan pomidor qo'shing va o'rtacha olovda taxminan 5-7 daqiqa qaynatib oling. Sizning ta'mingizga tuz va qalampir. Sosni xamir bilan aralashtirib, maydalangan pishloq va yangi reyhan sepib, issiq xizmat qiling.",
+  "about-company": "Kompaniya haqida",
+  "how-make": "Qanday qilib makaron qilamiz",
+  "mail": "Elektron pochta",
+  "connect-with-us": "Biz bilan bog'lanish",
+  "connect-zone": "Eksport zonasi bilan bog'liq",
+  "policy": "Maxfiylik siyosati",
+  "policy-cookie": "Cookie Siyosati",
+  "certificate-1": "Sanitariya epidemiologik xulosasi - O'zbekiston Respublikasi Sog'liqni saqlash vazirligi",
+  "certificate-2": "O'zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi AGROADAUSTAL majmui AGROASTON AGROASTON VAZIRLIGINI BOSHQARMASI TO'G'RISIDA \"AGROADAL MARKAZIDA XIZMAT KO'RSATISh\" DUK \"AGROADAL kompleks xizmatlari markazi\" davlat unitar korxonasi",
+  "certificate-3": "Muvofiqlik sertifikati - O'zbekiston Milliy sertifikatlashtirish tizimi",
+  "all": "Hammasi",
+  "short": "Qisqa",
+  "small": "Kichik",
+  "children": "Bolalar",
+  "special": "Maxsus",
+  "questions": "Biz bilan hozir bog‘laning",
+  "name": "Ism",
+  "phone": "Telefon raqam",
+  "comment": "Izoh",
+  "submit": "Jo'natish",
+  "phone-error": "Noto'g'ri telefon raqam formati",
+  "name-error": "Ismni kiriting",
+  "mail-error": "Noto‘g‘ri email formati",
+  "comment-error": "Izoh kamida 10 ta belgi bo‘lishi kerak",
+  "feature-1-title": "Malakali jamoa.",
+  "feature-1-description": "Don va uni qayta ishlash haqida hamma narsani biladigan yuqori malakali mutaxassislar.",
+  "feature-1-button": "Kompaniya haqida",
+  "feature-2-title": "Zamonaviy texnologiyalar.",
+  "feature-2-description": "Zamonaviy texnologiyalar benuqson sifatni ta'minlaydi.",
+  "feature-2-button": "Batafsil ma'lumot",
+  "feature-3-title": "Zo'r ta'm.",
+  "feature-3-description": "Hatto eng talabchan mijozlarning umidlariga javob beradigan mahsulotlar.",
+  "feature-3-button": "Katalogga o'ting",
+  "partner": "Bizning hamkorlar",
+  "flour": "Un",
+  "pastas": "Makaron",
+  "others": "Boshqa",
+  "address": "Manzil",
+  "delivery": {
+    "title": "Yetkazib berish butun O'zbekiston bo'ylab amalga oshiriladi",
+    "description": "Biz har kuni siz ishonishingiz mumkin bo'lgan mahsulotlarni olishingizga ishonch hosil qilish uchun ishlaymiz. Eco Mill un va makaron-bu bizning mutaxassislarimizning mahorati va ishlab chiqarishning har bir bosqichida qat'iy nazorat natijasidir."
+  },
+  "recipe-list": {
+    "ingredients": {
+      "recipe-spaghetti-ingredient-1": "Spagetti — 200 g",
+      "recipe-spaghetti-ingredient-2": "Zaytun moyi — 2 osh q.",
+      "recipe-spaghetti-ingredient-3": "Sarimsoq — 2–3 bo‘lak",
+      "recipe-spaghetti-ingredient-4": "Pomidor (yangi yoki konservalangan) — 3–4 dona",
+      "recipe-spaghetti-ingredient-5": "Tuz — taʼbga ko‘ra",
+      "recipe-spaghetti-ingredient-6": "Qora murch — taʼbga ko‘ra",
+      "recipe-spaghetti-ingredient-7": "Reyhan (yangi yoki quritilgan) — taʼbga ko‘ra",
+      "recipe-spaghetti-ingredient-8": "Parmesan pishlog‘i (ixtiyoriy) — sepish uchun"
+    },
+    "lists": {
+      "recipe-spaghetti-step-1": "Spagettini pishiring: katta qozonda tuzlangan suvni qaynatib oling, spagettini 8–10 daqiqada al dente holatiga keltiring.",
+      "recipe-spaghetti-step-2": "Sousni tayyorlang: o‘rtacha olovda zaytun moyida sarimsoqni oltin tusga kirguncha qovuring.",
+      "recipe-spaghetti-step-3": "Pomidorlarni qo‘shing: mayda to‘g‘rab, 5–7 daqiqa pishiring; tuz, murch, reyhan seping.",
+      "recipe-spaghetti-step-4": "Makaronni aralashtiring: spagettini sousga qo‘shib, kerak bo‘lsa ozroq makaron suvidan soling.",
+      "recipe-spaghetti-step-5": "Taomni tortiq qiling: ustiga parmesan va yangi reyhan sepib, issiq holda dasturxonga qo‘ying."
+    }
+  },
+  "about-us-description": "Biz o'z mahsulotlarining benuqson sifati va jamoaning professionalligi bilan faxrlanadigan korxonamiz. Eco Mill un va makaron mahsulotlarini ishlab chiqaradi, ular ishlab chiqarishning har bir bosqichida tabiiylik, ta'm va qat'iy nazoratni birlashtiradi.Eko tegirmonining yuragi bizning mutaxassislarimizdir. Bu donni qayta ishlash san'atini yaxshi biladigan va har bir detalda mukammallikka intiladigan yuqori malakali mutaxassislar jamoasi. Ularning tajribasi va fidoyiligi tufayli mahsulotlarimiz eng yuqori umidlarga javob beradi.",
+  "abouts": {
+    "about-1": {
+      "label": "Zamonaviy ishlab chiqarish",
+      "description": "Ushbu hikoyalardan Ilhom oling."
+    },
+    "about-2": {
+      "label": "Vaqt sinovidan o'tgan lazzat",
+      "description": "Ushbu hikoyalardan Ilhom oling."
+    },
+    "about-3": {
+      "label": "Daladan qadoqlashgacha sifat",
+      "description": "Ushbu hikoyalardan Ilhom oling."
+    }
+  },
+  "product-card": {
+    "product-1": {
+      "header": "Boshlash",
+      "title": "Mezze Maniche con sugo di datterino, burrata e pistcchi",
+      "description": "Qaysi darajadagi sayyoh ekanligingizni aniqlash kelajakdagi sayohatlarni rejalashtirishda muhim vosita bo'lishi mumkin. Ushbu piyoda yurish bo'yicha qo'llanma sizga barcha yo'llar va zamonaviy sayohatchilar kabi turli xil veb-saytlar tomonidan o'rnatilgan turli xil yurish reytinglariga muvofiq sayohatlarni rejalashtirishga yordam beradi. Siz qaysi turdagi sayyohsiz – Ajam, o'rtacha, ilg'or o'rtacha, mutaxassis yoki mutaxassis backpacker?"
+    },
+    "product-2": {
+      "header": "YURISH UCHUN ZARUR NARSALAR",
+      "title": "To'g'ri yurish jihozlarini tanlash!",
+      "description": "Piyoda yurishni boshlashning yoqimli tomoni shundaki, sizga hech qanday maxsus jihozlar kerak emas, ehtimol sizda mavjud bo'lgan narsalardan xalos bo'lishingiz mumkin. Kiyimdan boshlaylik. Piyoda yurishni boshlaydiganlarning odatiy xatosi jinsi shimlar va oddiy kiyim kiyishdir, agar ular terlashsa yoki ho'l bo'lsa, og'irlashadi va chayqaladi."
+    },
+    "product-3": {
+      "header": "QAYERGA BORASIZ - BU KALIT",
+      "title": "Xarita va vaqtingizni tushuning",
+      "description": "Boshlash uchun piyoda yurish bo'yicha qo'llanma va xaritani chop eting. Agar yomg'ir yog'ayotgan bo'lsa, ularni Zip-qulfli sumkaga tashlang. Qo'llanmani o'qing, xaritani o'rganing va nimani kutish haqida yaxshi tasavvurga ega bo'ling. Men zam sifatida mening keyingi bosqich nima bilish kabi. Misol uchun, men qo'llanmani o'qib chiqaman va shuni bilamanki, bir mil ichida men chorrahada o'ngga burilaman.."
+    }
+  },
+  "advantages": {
+    "label": "EcoMill afzalliklari",
+    "advantages-1": {
+      "title": "Shaffoflik va ishonchlilik",
+      "description": "Biz bilan ishlash oson: aniq muddatlar, adolatli narxlar va belgilangan mahsulot xususiyatlariga to'liq muvofiqlik."
+    },
+    "advantages-2": {
+      "title": "Tabiiy tarkibi",
+      "description": "Hech qanday qo'shimchalar yoki GMOlar yo'q - faqat tanlangan bug'doy va toza suv. Mahsulotlarimizning asosi tabiiylikdir."
+    },
+    "advantages-3": {
+      "title": "Ekologik va xavfsiz",
+      "description": "Tabiatga ehtiyotkorlik bilan munosabatda bo‘lib, sanitariya me’yorlariga qat’iy rioya qilamiz. Mahsulotlar ko'p bosqichli sifat nazoratidan o'tadi."
+    }
+  },
+  "technology": {
+    "tech-1": {
+      "title": "Bizning makaronlarimiz",
+      "description": "Ushbu hikoyalardan ilhom oling.",
+      "content": "Biz keng assortimentdagi makaron mahsulotlarini ishlab chiqaramiz: spagetti, penne, fuzilli, tortilla va boshqalar. Har bir tur eng yaxshi bug‘doydan tayyorlanadi va har bosqichda sifat nazoratidan o‘tadi. Bizning makaronlar shaklini yo‘qotmaydi, qaynashda buzilmaydi va har qanday taom uchun mos keladi. Biz ilg‘or texnologiyalarni joriy qilamiz va jahon tendentsiyalarini kuzatib boramiz, shuning uchun sizga nafaqat mazali, balki mukammal sifatli mahsulotlar yetkazib beramiz. Eso Mill — bu o‘z ishining ustalari va zamonaviy uskunalar mehnati natijasidir."
+    },
+    "tech-2": {
+      "title": "Eng yaxshi mijozlar",
+      "description": "Ushbu hikoyalardan ilhom oling.",
+      "content": "Qaysi darajadagi sayohatchi ekanligingizni aniqlash kelajakdagi yurishlaringizni rejalashda muhim vosita bo‘lishi mumkin. Ushbu yurish darajalari bo‘yicha qo‘llanma sizga All Trails va Modern Hiker kabi saytlar tomonidan belgilangan yurish reytinglariga muvofiq yurishlarni rejalashda yordam beradi."
+    },
+    "tech-3": {
+      "title": "Haqiqiy mijozlarning hikoyalari",
+      "description": "Ushbu hikoyalardan ilhom oling.",
+      "content": "Qaysi darajadagi sayohatchi ekanligingizni aniqlash kelajakdagi yurishlaringizni rejalashda muhim vosita bo‘lishi mumkin. Ushbu yurish darajalari bo‘yicha qo‘llanma sizga All Trails va Modern Hiker kabi saytlar tomonidan belgilangan yurish reytinglariga muvofiq yurishlarni rejalashda yordam beradi. Qaysi turdagi yurishchi ekanligingizni bilasizmi — boshlovchi, o‘rta, rivojlangan o‘rta, ekspert yoki ekspert sayohatchi?"
+    },
+    "tech-4": {
+      "title": "Haqiqiy hikoyalar",
+      "description": "Ushbu hikoyalardan ilhom oling.",
+      "content": "Qaysi darajadagi sayohatchi ekanligingizni aniqlash kelajakdagi yurishlaringizni rejalashda muhim vosita bo‘lishi mumkin. Ushbu yurish darajalari bo‘yicha qo‘llanma sizga All Trails va Modern Hiker kabi saytlar tomonidan belgilangan yurish reytinglariga muvofiq yurishlarni rejalashda yordam beradi."
+    },
+    "tech-5": {
+      "title": "Mijozlar hikoyalari",
+      "description": "Ushbu hikoyalardan ilhom oling.",
+      "content": "Qaysi darajadagi sayohatchi ekanligingizni aniqlash kelajakdagi yurishlaringizni rejalashda muhim vosita bo‘lishi mumkin. Ushbu yurish darajalari bo‘yicha qo‘llanma sizga All Trails va Modern Hiker kabi saytlar tomonidan belgilangan yurish reytinglariga muvofiq yurishlarni rejalashda yordam beradi. Qaysi turdagi yurishchi ekanligingizni bilasizmi — boshlovchi, o‘rta, rivojlangan o‘rta, ekspert yoki ekspert sayohatchi?"
+    }
+  },
+  "manufacturing": "ISHLAB CHIQARISH TEXNOLOGIYASI",
+  "all-right": "Barcha huquqlar himoyalangan",
+  "company": "Kompaniya",
+  "stay": "Yangiliklardan xabardor bo'ling",
+  "email": "Sizning e-pochta manzilingiz",
+  "empty": "Bo'sh",
+  "flour-catalog": {
+    "flour-1": {
+      "title": "Bug‘doy uni Toshkent Premium - Eng yuqori nav",
+      "description": "Bug‘doy uni Toshkent Premium - Eng yuqori nav"
+    },
+    "flour-2": {
+      "title": "Bug‘doy uni Toshkent Premium - Eng yuqori nav",
+      "description": "Bug‘doy uni Toshkent Premium - Eng yuqori nav"
+    },
+    "flour-3": {
+      "title": "Bug‘doy uni Toshkent Premium - Birinchi nav",
+      "description": "Birinchi nav tavsifi"
+    },
+    "flour-4": {
+      "title": "Bug‘doy uni",
+      "description": "Bug‘doy uni Toshkent Premium - Birinchi nav"
+    },
+    "flour-5": {
+      "title": "Bug‘doy uni Toshkent Premium - Ikkinchi nav",
+      "description": "Spaghettini tavsifi"
+    },
+    "flour-6": {
+      "title": "Bug‘doy uni Toshkent Premium - Ikkinchi nav",
+      "description": "Spaghettini tavsifi"
+    },
+    "flour-7": {
+      "title": "Bug‘doy uni - Birinchi nav",
+      "description": "Spaghettini tavsifi"
+    },
+    "flour-8": {
+      "title": "Bug‘doy uni - Birinchi nav",
+      "description": "Spaghettini tavsifi"
+    },
+    "flour-9": {
+      "title": "Bug‘doy uni Original 999 - Birinchi nav",
+      "description": "Spaghettini tavsifi"
+    },
+    "flour-10": {
+      "title": "Bug‘doy uni Original 999 - Birinchi nav",
+      "description": "Spaghettini tavsifi"
+    },
+    "flour-11": {
+      "title": "Bug‘doy uni Original Grain - Birinchi nav",
+      "description": "Spaghettini tavsifi"
+    },
+    "flour-12": {
+      "title": "Bug‘doy uni Original Grain - Birinchi nav",
+      "description": "Spaghettini tavsifi"
+    }
+  },
+  "product-catalog": {
+    "product-1": {
+      "title": "Penne",
+      "description": "Marble queen pothos nisbatan qurg‘oqchilikka chidamli o‘simlik bo‘lib, uni ortiqcha sug‘orishdan ehtiyot bo‘lish kerak. Agar siz o‘simlikni ortiqcha sug‘orsangiz, barglari sarg‘ayib to‘kiladi. Agar kam sug‘orsangiz, barglari so‘lib qoladi. Eng yaxshi usul: barmog‘ingizni tuproqqa tiqing. Agar ustki 2–3 sm tuproq quruq bo‘lsa, sug‘orish vaqti keldi."
+    },
+    "product-2": {
+      "title": "Fusilli",
+      "description": "Marble queen pothos nisbatan qurg‘oqchilikka chidamli o‘simlik bo‘lib, uni ortiqcha sug‘orishdan ehtiyot bo‘lish kerak. Agar siz o‘simlikni ortiqcha sug‘orsangiz, barglari sarg‘ayib to‘kiladi. Agar kam sug‘orsangiz, barglari so‘lib qoladi. Eng yaxshi usul: barmog‘ingizni tuproqqa tiqing. Agar ustki 2–3 sm tuproq quruq bo‘lsa, sug‘orish vaqti keldi."
+    },
+    "product-3": {
+      "title": "Tubetti Rigati",
+      "description": "Marble queen pothos nisbatan qurg‘oqchilikka chidamli o‘simlik bo‘lib, uni ortiqcha sug‘orishdan ehtiyot bo‘lish kerak. Agar siz o‘simlikni ortiqcha sug‘orsangiz, barglari sarg‘ayib to‘kiladi. Agar kam sug‘orsangiz, barglari so‘lib qoladi. Eng yaxshi usul: barmog‘ingizni tuproqqa tiqing. Agar ustki 2–3 sm tuproq quruq bo‘lsa, sug‘orish vaqti keldi."
+    },
+    "product-4": {
+      "title": "Spaghettini",
+      "description": "Marble queen pothos nisbatan qurg‘oqchilikka chidamli o‘simlik bo‘lib, uni ortiqcha sug‘orishdan ehtiyot bo‘lish kerak. Agar siz o‘simlikni ortiqcha sug‘orsangiz, barglari sarg‘ayib to‘kiladi. Agar kam sug‘orsangiz, barglari so‘lib qoladi. Eng yaxshi usul: barmog‘ingizni tuproqqa tiqing. Agar ustki 2–3 sm tuproq quruq bo‘lsa, sug‘orish vaqti keldi."
+    },
+    "product-5": {
+      "title": "Tubetti Rigati (1.2kg)",
+      "description": "Marble queen pothos nisbatan qurg‘oqchilikka chidamli o‘simlik bo‘lib, uni ortiqcha sug‘orishdan ehtiyot bo‘lish kerak. Agar siz o‘simlikni ortiqcha sug‘orsangiz, barglari sarg‘ayib to‘kiladi. Agar kam sug‘orsangiz, barglari so‘lib qoladi. Eng yaxshi usul: barmog‘ingizni tuproqqa tiqing. Agar ustki 2–3 sm tuproq quruq bo‘lsa, sug‘orish vaqti keldi."
+    }
+  },
+  "ordered": "Hozir buyurtma bering",
+  "characteristics": {
+    "characteristic-1": "Xususiyat",
+    "characteristic-2": "Boshqa xususiyat",
+    "characteristic-3": "Yana bir xususiyat",
+    "characteristic-4": "Qo‘shimcha xususiyat"
+  }
+}
+

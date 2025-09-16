@@ -1,0 +1,50 @@
+.navlink {
+    color: #666666;
+    font-weight: 400;
+    font-size: 13px;
+    background-color: transparent;
+    text-align: center;
+    padding: 0;
+    font-family: "Be Vietnam Pro", "Roboto", serif;
+
+    &:hover {
+        background-color: transparent;
+    }
+
+    &:where([data-active], [aria-current='page']) {
+        font-weight: 600;
+
+        &,
+        &:hover {
+            .linkIcon {
+                color: var(--mantine-color-blue-light-color);
+            }
+        }
+    }
+}
+
+.headerNavlink {
+    color: #666666;
+    font-weight: 400;
+    font-size: 13px;
+    width: auto;
+    background-color: transparent;
+    text-transform: uppercase;
+    padding: 0;
+    font-family: "Be Vietnam Pro", "Roboto", serif;
+
+    &:hover {
+        background-color: transparent;
+    }
+
+    &:where([data-active], [aria-current='page']) {
+        font-weight: 600;
+
+        &,
+        &:hover {
+            .linkIcon {
+                color: var(--mantine-color-blue-light-color);
+            }
+        }
+    }
+}

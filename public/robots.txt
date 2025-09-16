@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Allow: /static/
+User-agent: Googlebot
+Disallow: /no-google/
+User-agent: Bingbot
+Disallow: /no-bing/
+
+Allow: /about/
+Allow: /catalog/
+Allow: /contact/
+Allow: /guarantees/
+Allow: /recipe/
+Allow: /reviews/
+
+Sitemap: https://ecomill.uz/sitemap.xml

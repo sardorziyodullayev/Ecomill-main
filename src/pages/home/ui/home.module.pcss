@@ -1,0 +1,308 @@
+.homeAbout {
+    padding-top: var(--mantine-spacing-sm);
+    padding-bottom: 165px;
+    background: #165601;
+    color: #ffffff;
+
+    .homeAboutRoundCard {
+        justify-content: center;
+        align-items: center;
+        gap: var(--mantine-spacing-xl);
+        flex-wrap: wrap;
+        padding-top: 125px;
+    }
+
+    .homeAboutTitle {
+        font-size: 48px;
+        font-weight: 700;
+        line-height: 60px;
+    }
+
+    .homeAboutText {
+        text-align: left;
+        padding-top: var(--mantine-spacing-xl);
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 32px;
+    }
+
+    .homeAboutBox {
+        position: relative;
+        width: 360px;
+        height: 360px;
+        border-radius: 50%;
+        overflow: hidden;
+
+        .homeAboutBoxImage {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .homeAboutBoxBefore {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            width: 340px;
+            height: 340px;
+            background: linear-gradient(0deg, #165601 0%, transparent 50%);
+            border-radius: 50%;
+            padding-bottom: 20px;
+
+            .boxBeforeTitle {
+                font-size: 32px;
+                font-weight: 700;
+                line-height: 29px;
+                text-align: center;
+            }
+
+            .boxBeforeText {
+                margin-top: var(--mantine-spacing-sm);
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 17px;
+                text-align: center;
+                width: 100px;
+            }
+        }
+    }
+}
+
+
+.advantages {
+    padding-bottom: 90px;
+    padding-top: var(--mantine-spacing-sm);
+    background: #165601;
+    text-align: center;
+
+    .advantagesContainer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        .advantagesTitle {
+            font-size: 48px;
+            font-weight: 400;
+            line-height: 60px;
+            color: #FEBA5C;
+        }
+
+        .advantagesText {
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 28px;
+            color: #ffffff;
+            max-width: 60%;
+        }
+
+        .advantagesGrid {
+            margin-top: 64px;
+
+            .advantagesStack {
+                align-items: center;
+
+                .advantagesGridTitle {
+                    font-size: 30px;
+                    font-weight: 400;
+                    color: #FEBA5C;
+                    line-height: 40px;
+                }
+
+                .advantagesGridText {
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #ffffff;
+                }
+            }
+        }
+    }
+
+}
+
+.homeWrapperGrid {
+    align-items: stretch;
+    margin-top: 150px;
+    margin-bottom: 150px;
+
+    .homeWrapperGridCard {
+        border-radius: 0;
+        height: 100%;
+        padding: 0;
+        background-color: transparent;
+
+        .homeWrapperGridCardT {
+            margin-bottom: var(--mantine-spacing-sm);
+            color: #38120C;
+            font-size: 32px;
+        }
+
+        .homeWrapperGridText {
+            font-size: 14px;
+            font-weight: 500;
+            max-width: 600px;
+            color: #38120CB2;
+            line-height: 1.5;
+        }
+
+        .homeWrapperGridTitle {
+            text-transform: uppercase;
+            font-weight: 400;
+            margin-top: var(--mantine-spacing-md);
+            font-size: 24px;
+            color: #38120C;
+        }
+    }
+
+    .homeWrapperGridCard2 {
+        padding: 0;
+        background-color: transparent;
+        border-radius: 0;
+        height: 100%;
+
+        .homeWrapperGridCard2Section {
+            height: 100%;
+
+            .homeWrapperGridCard2SectionI {
+                max-height: 250px;
+                height: calc(100% - 25px);
+                object-fit: contain;
+            }
+        }
+
+        .homeWrapperGridCard2Text {
+            text-align: center;
+            font-weight: 500;
+        }
+    }
+}
+
+.homeFlex {
+    justify-content: space-between;
+    align-items: center;
+    margin-top: var(--mantine-spacing-xl);
+    margin-bottom: var(--mantine-spacing-sm);
+    border-bottom: 5px solid #38120C;
+
+    .homeFlexTitle {
+        font-size: 36px;
+        font-weight: 700;
+        color: #38120C;
+    }
+
+    .homeFlexTitle2 {
+        font-size: 24px;
+        font-weight: 400;
+        color: #38120C;
+    }
+
+    .homeFlexLink {
+        text-decoration: none;
+    }
+}
+
+.homeWrapperGridRecipe {
+    .homeWrapperGridRecipeCard {
+        padding: var(--mantine-spacing-lg);
+        border-radius: 0;
+        height: 100%;
+        background-color: transparent;
+
+        .homeWrapperGridRecipeCardI {
+            height: 300px;
+        }
+
+        .homeWrapperGridRecipeCardText {
+            text-align: center;
+            margin-top: var(--mantine-spacing-md);
+            font-weight: 700;
+            font-size: 18px;
+            color: #38120C;
+        }
+    }
+}
+
+.homeParallax {
+    margin-top: 150px;
+    margin-bottom: 150px;
+    height: 60vh;
+    position: relative;
+}
+
+.testimonials {
+    position: relative;
+    padding-top: var(--mantine-spacing-sm);
+    background-color: #165601;
+    background-image: url("../../../shared/assets/image/cxx.png");
+    background-size: contain;
+    background-position: 0 100px;
+    z-index: 0;
+
+    @media (max-width: 992px) {
+        background-image: none;
+    }
+
+    .testimonialsBack {
+        position: absolute;
+        z-index: -1;
+    }
+
+    .testimonialsBack1 {
+        top: -150px;
+        right: 0;
+        rotate: 110deg;
+        width: 500px;
+        height: 500px;
+    }
+
+    .testimonialsBack2 {
+        top: 20%;
+        left: 0;
+        width: 700px;
+        height: 700px;
+    }
+
+    .testimonialsBack3 {
+        bottom: 0;
+        right: 0;
+        rotate: 110deg;
+        width: 900px;
+        height: 900px;
+    }
+
+    .testimonialsTitle {
+        font-weight: 700;
+        font-size: 50px;
+        line-height: 60px;
+        text-align: right;
+        text-transform: uppercase;
+        color: #FEBA5C;
+
+        @media (max-width: 512px) {
+            font-size: 40px;
+            line-height: 40px;
+        }
+    }
+
+    .testimonialsDescription {
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 28px;
+        text-align: right;
+        color: #ffffff;
+    }
+}
+
+.headerHero {
+    min-height: 600px;
+}
+

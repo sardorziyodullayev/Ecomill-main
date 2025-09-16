@@ -1,0 +1,35 @@
+.headerContainer {
+    padding: 0;
+    height: 115px;
+}
+
+.headerWrapper {
+    height: calc(100% - 10px);
+    align-items: center;
+    justify-content: space-between;
+    padding-left: var(--mantine-spacing-md);
+    padding-right: var(--mantine-spacing-md);
+
+    .headerGroup {
+        z-index: 1000;
+        height: 100%;
+        align-items: center;
+        gap: var(--mantine-spacing-xl);
+    }
+
+    .headerSelect {
+        z-index: 1000;
+        max-width: 120px;
+        font-weight: 300;
+    }
+}
+
+.headerDivider {
+    width: 100vw;
+    height: 10px;
+    left: 0;
+    position: absolute;
+    background: #ffffff;
+    border-top: 5px solid #175700;
+    border-bottom: 3px solid #175700;
+}
